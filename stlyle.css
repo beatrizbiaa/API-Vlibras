@@ -1,0 +1,44 @@
+/* Reset simples */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Times New Roman', Times, serif;
+    background: #f4f6fa;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+  }
+  
+  /* Título */
+  h1 {
+    color: #0067ee;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  /* Parágrafos */
+  p {
+    max-width: 800px;
+    margin: 0 auto 15px auto;
+    background: rgb(203, 224, 252);
+    padding: 15px;
+    border-radius: 35px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    font-size: 1rem;
+  }
+  
+  /* Responsivo */
+  @media (max-width: 600px) {
+    p {
+      font-size: 0.95rem;
+      padding: 12px;
+    }
+  }
+
+  
+  
